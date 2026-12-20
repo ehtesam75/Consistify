@@ -11,3 +11,6 @@ runserver.out.log
 AUDIT_REPORT.md
 habits/test_create.txt
 
+test-out4.txt
+test-progress.txt
+.puku/config.json
