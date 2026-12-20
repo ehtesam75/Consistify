@@ -2,7 +2,11 @@
  
 **A social, analytics-driven habit tracker built with Django. Track habits with friends, stay accountable, and compete on consistency, backed by streaks, a consistency score, and visual insights.**
  
-[Features](#-features) • [Habit Types](#-habit-types) • [Analytics](#-analytics--insights) • [Consistency Score](#-consistency-score) • [Friends](#-friends--progress-sharing)
+<div align="center">
+ 
+[Features](https://github.com/ehtesam75/Consistify#-features) • [Habit Types](https://github.com/ehtesam75/Consistify#-habit-types) • [Analytics](https://github.com/ehtesam75/Consistify#-analytics--insights) • [Consistency Score](https://github.com/ehtesam75/Consistify#-consistency-score) • [Friends](https://github.com/ehtesam75/Consistify#-friends--progress-sharing)
+ 
+</div>
  
 ## 🚀 Overview
  
@@ -18,14 +22,14 @@ Behind that sits flexible habit management and detailed progress analytics:
 
 | Area | What you get |
 |------|--------------|
-| 🔐 **Authentication** | User registration and login, with habits kept private to each user |
-| 🧩 **Habit Management** | Multiple habits with Binary, Partial, or Quantitative tracking |
-| 📊 **Unified Tracking** | One `completion_percentage` field drives every metric |
-| 📈 **Analytics** | Consistency Score, completion rate, streaks, best day, trends, missed vs completed, finalized-day reporting |
-| 📄 **Habit Detail Page** | Completion history, streaks, average daily value, consistency score, trend charts |
-| 🌍 **Global Dashboard** | Overview of all habits, best and weakest performers, overall discipline summary |
-| 👥 **Friends** | Friend requests, friend analytics, friends-only leaderboard, opt-in progress sharing |
-| 📱 **UI/UX** | Responsive design, dark mode, dashboard-style interface, drag-and-drop ordering, charts |
+| **Authentication** | User registration and login, with habits kept private to each user |
+| **Habit Management** | Multiple habits with Binary, Partial, or Quantitative tracking |
+| **Unified Tracking** | One `completion_percentage` field drives every metric |
+| **Analytics** | Consistency Score, completion rate, streaks, best day, trends, missed vs completed, finalized-day reporting |
+| **Habit Detail Page** | Completion history, streaks, average daily value, consistency score, trend charts |
+| **Global Dashboard** | Overview of all habits, best and weakest performers, overall discipline summary |
+| **Friends** | Friend requests, friend analytics, friends-only leaderboard, opt-in progress sharing |
+| **UI/UX** | Responsive design, dark mode, dashboard-style interface, drag-and-drop ordering, charts |
 
 ## 🧩 Habit Types
 
